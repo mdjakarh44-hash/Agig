@@ -1,0 +1,8 @@
+{
+  "name": "আমার টালি খাতা",
+  "description": "সম্পূর্ণ অফলাইন ডিজিটাল টালি খাতা অ্যাপ — গ্রাহকের বাকি, জমা, পাওনা-দেনা হিসাব, দৈনিক ও মাসিক রিপোর্ট, PDF প্রিন্ট এবং ব্যাকআপ ও রিস্টোর।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
